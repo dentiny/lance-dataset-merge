@@ -1,7 +1,7 @@
 # lance-dataset-merge
 
 A Rust library for metadata-only concatenation of Lance datasets in object storage. Uses
-Lance **14.0.1** with standard Cargo version requirements and a checked-in `Cargo.lock`.
+Lance **15.0.0** with standard Cargo version requirements and a checked-in `Cargo.lock`.
 
 Assumptions:
 
